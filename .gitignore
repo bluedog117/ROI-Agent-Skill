@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local databases and generated artifacts
+*.sqlite
+*.sqlite3
+*.db
+fixtures/*.jsonl
+!fixtures/.gitkeep
+events.jsonl
+trace_bundle.json
+recommendations.json
+owner_notifications.json
+skill_roi_weekly.md
+skill_roi_dashboard.html
+
+# Local operator manual kept out of the public GitHub package by request.
+使用说明书.md

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-skill-roi"
+version = "0.1.0"
+description = "Local-first audit layer for measuring AI agent skill ROI."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "Agent Skill ROI Contributors" }
+]
+keywords = [
+  "ai-agents",
+  "agent-observability",
+  "llmops",
+  "evals",
+  "sqlite"
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Quality Assurance",
+  "Topic :: System :: Monitoring"
+]
+dependencies = []
+
+[project.scripts]
+skill-roi = "skill_roi.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["skill_roi*"]
